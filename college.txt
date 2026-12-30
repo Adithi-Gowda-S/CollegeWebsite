@@ -1,1 +1,2 @@
-College details updated by remote developer
+
+College details updated by both developers
